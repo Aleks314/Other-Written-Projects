@@ -3,7 +3,7 @@ A further collation of other written works and codes (where applicable). This re
 
 Mathematical Geoscience - a study of jökulhlaups, otherwise known as glacial outburst flooding, an investigation into the mechanisms that govern these phenomena by considering models such as the Nye model and the Spring-Hutter model. 
 
-Finite Element Methods for Partial Differential Equations - a study into solving Laplace's equation in both convex and non-convex domains. This work contains the preliminaries of finite element methods before employing them to solve equations numerically. 
+Finite Element Methods for Partial Differential Equations - a study into solving Laplace's equation in both convex and non-convex domains. This work contains the preliminaries of finite element methods before employing them to solve equations numerically. I have also added codes used during this study to the folder 'Codes FEM PDE'.
 
 Biological Microswimmers (Mathematical Modelling) - a group study into the different mechanism that explain the accumulation of microorganism into corners of their containers, even when stochastic motion is assumed. The code used for this project can be found in https://github.com/intimantripp/BrownianMicroswimmers/, with my contribution in particular found in https://github.com/intimantripp/BrownianMicroswimmers/blob/main/model_2.ipynb. The research of this topic was done as a group, though the written report is my own. 
 
